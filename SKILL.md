@@ -40,6 +40,13 @@ The design is checked in Claude first. Once the person has seen the deck, always
 **Proof:** `compare` (two columns, left = today or option A, right = Hive on Violet 50, 3 to 5 points each), `competitors`, `stats` (2 to 4 numbers, real figures only, Sunrise light), `chart`, `diagram`, `quote`, `logos`, `longform`.
 **Plan and close:** `process`, `roadmap`, `rollout`, `pricing`, `links`, `closing` (dark ground, CTA of 1 to 3 words), `prefooter`.
 
+## Roadmap requests
+If the person mentions a roadmap, always use the `roadmap` layout (Now / Next / Later), even when there are no set dates. The layout works without dates: the columns carry the order and each has a status word (Shipped, In progress, Planned).
+- Don't ask for dates first and don't invent any. Sort items into Now, Next and Later from what the person told you, up to 3 items each.
+- Don't swap in `rollout` (the dated Gantt) unless the person asks for a timeline with weeks or months. If they give quarters, you may label the columns with them.
+- Keep the "Roadmap items can change" line in the footer. Replace its `[Date]` with the month and year of the deck, not a delivery date.
+- Only include items the person says are approved to share with customers. If unsure, ask once.
+
 ## Look in numbers (1920 x 1080, so you can sanity-check a copied slide)
 - Ground `#fbfcfe` (Paper). Headings `#0d1b3e` (Navy). Body `#4e4f52`. Action and rules `#5260ee`. Eyebrow and links `#3b45c4`. Soft fill `#f4f3ff`. Card border `#e3e5ee`, white fill.
 - Margins: 112px left and right. Eyebrow at top 104 (26px, 700, `#3b45c4`). Title at top 152 (Inter Tight 68px, 700, line-height 1.05, letter-spacing -0.02em). Content starts at about y 360 to 400 and ends by y 940.
