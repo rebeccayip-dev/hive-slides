@@ -55,6 +55,17 @@ One light per slide, chosen by meaning: **Sunrise** (from the bottom) for result
 ## Logo
 Always the real Hive logo file already in the layout. Never a text stand-in, grey box or retyped wordmark. Use the white or reversed logo on dark and strong-gradient grounds, as the layout does.
 
+## Other companies' logos
+When the person asks for another company's logo (a customer on a cover, a logo wall, a competitor comparison), find the real logo in this order:
+1. **Wikimedia Commons first** (commons.wikimedia.org). Use WebSearch and WebFetch to find the company's logo file page and its direct file link. Prefer the SVG and the current version of the logo.
+2. **If Wikimedia doesn't have it, the company's own website.** Look for a press, brand or media page first, then the logo in the site header. Use the company's official site only, not third-party logo collections.
+3. Use the logo exactly as found. Don't recolor, redraw, stretch, crop or add effects. If a light and a dark version exist, pick the one that reads on the slide's ground. For Google Slides, convert SVG to a transparent PNG at least 2x the display size.
+4. Put it in the layout's logo slot (`logos`, `cover` and similar). On a logo wall, keep every logo at a consistent visual height.
+5. If you can't fetch it (a site blocks the download, or the file won't save), don't redraw it or type the company name as a stand-in. Leave a clearly marked `[Customer logo]` placeholder in that slot, tell the person which logo is missing, and ask them to attach it.
+6. Tell the person where each logo came from (Wikimedia or the company's site).
+
+This is only for other companies. Hive's own logo always comes from the real file already in the layout, never from the web.
+
 ## Voice
 Short, tight, a little quirky, like a teammate who already did the thing. Headlines 2 to 5 words, sentence case. Benefit first, then how. At most one wink per deck. Second person, contractions, curly quotes. No em-dashes. Never use: unlock, seamless, elevate, empower, leverage, robust, revolutionize, game-changing, delve, "in today's fast-paced world", "X isn't just Y, it's Z". Product names exact: Hive, Buzz (AI), Sidekick (meeting assistant), Hive OS.
 
