@@ -39,12 +39,13 @@ Applies to layouts with a product visual slot: `cover-product`, `bullets`, `hero
 ## What you may not change
 - Positions, sizes, font sizes, colors, radii, borders, gaps, backgrounds, logo, icons.
 - Do not add new decorative elements, extra gradients, emoji or sparkle icons.
+- No floating gradients or glow images behind words. When you copy a layout that has a small glow image sitting behind a headline word (the `splitimage` layout does), delete that image and leave the text on the plain ground.
 - Do not mix in another layout's markup. If nothing fits, use the closest layout and cut content.
 
 ## Layout catalog (file id: use, limits)
 **Open:** `cover` (Daylight light from top, title up to 6 words, one-line subtitle, presenter and date), `cover-product` (product UI image), `cover-bold` (bold treatment), `agenda`, `mission`, `about`, `team`.
 **Story:** `section` (divider: number, title up to 5 words, optional one-line kicker), `statement`, `points4` (header plus four points), `bullets` (bullets with screenshot), `cards` (2 to 4 cards, line icon, heading up to 5 words, body up to 25 words), `cards4`.
-**Product:** `features3` (three containers: icon, name 1 to 3 words, 2 to 3 bullets of about 7 words), `features6`, `benefits3`, `howitworks`, `heroimage`, `imagepoints`, `splitimage`.
+**Product:** `features3` (three containers: icon, name 1 to 3 words, 2 to 3 bullets of about 7 words), `features6`, `benefits3`, `howitworks`, `heroimage`, `imagepoints`, `splitimage` (delete the small glow image behind the headline word, keep the headline on the plain ground).
 **Proof:** `compare` (two columns, left = today or option A, right = Hive on Violet 50, 3 to 5 points each), `competitors`, `stats` (2 to 4 numbers, real figures only, Sunrise light), `chart`, `diagram`, `quote`, `logos`, `longform`.
 **Plan and close:** `process`, `roadmap`, `rollout`, `pricing`, `links`, `closing` (dark ground, CTA of 1 to 3 words), `prefooter`.
 
@@ -65,7 +66,7 @@ If the person mentions a roadmap, always use the `roadmap` layout (Now / Next / 
 - Fonts: Inter Tight (headings), Inter (body), Roboto Mono (Buzz output, timestamps).
 
 ## Light and color
-One light per slide, chosen by meaning: **Sunrise** (from the bottom) for results and finished work, **Daylight** (from the top) for collaboration and overviews, **Dusk** (from the top right) for handoffs, automation, Buzz and the closing. Use the template's own backgrounds. Never invent a gradient, never blend Honey straight into Violet, and never put body text on a gradient.
+One light per slide, chosen by meaning: **Sunrise** (from the bottom) for results and finished work, **Daylight** (from the top) for collaboration and overviews, **Dusk** (from the top right) for handoffs, automation, Buzz and the closing. Use the template's own backgrounds. Never invent a gradient, never blend Honey straight into Violet, and never put body text on a gradient. Never leave a floating gradient or glow image behind a headline word or any other text.
 
 ## Logo
 Always the real Hive logo file already in the layout. Never a text stand-in, grey box or retyped wordmark. Use the white or reversed logo on dark and strong-gradient grounds, as the layout does.
