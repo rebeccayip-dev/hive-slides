@@ -12,7 +12,7 @@ Make Hive decks by **copying real layouts from the Hive Slides Template and swap
 ## Workflow
 1. Outline the story first: one idea per slide, headline of 2 to 5 words, sentence case.
 2. Pick a layout per slide from the catalog below. Prefer variety, but repeat a layout rather than invent a new one.
-3. Create the deck from the Slides type with the Hive Marketing Brand design system (https://claude.ai/artifact/3pPL9Hecgyvuo9XpYqEuuN). Copy each chosen layout file from the template into the new deck, then edit **text only**.
+3. Create the deck from the Slides type with the Hive Marketing Brand design system (https://claude.ai/artifact/3pPL9Hecgyvuo9XpYqEuuN). Copy each chosen layout file from the template into the new deck, then edit **text only**. For any slide with a product visual, follow Product UI visuals below.
 4. Preview 2 or 3 slides, including the densest one. Fix overflow by splitting the slide, never by shrinking type.
 5. Hand over the deck link, then **always ask whether they want the slides built out in Google Slides** (see Google Slides handoff below).
 
@@ -22,6 +22,14 @@ The design is checked in Claude first. Once the person has seen the deck, always
 - If yes, build it from the approved deck, keeping the same layouts, text, order and logo. Don't redesign or reword anything. Google Slides drops SVG, so convert the logo and any SVG art to transparent PNG at least 2x the display size, and never swap in text.
 - If the Google Slides connector isn't available, say so and offer the deck's export as a PowerPoint (.pptx) that opens in Google Slides.
 - If no, you're done. Don't ask again in the same conversation unless they bring it up.
+
+## Product UI visuals
+Applies to layouts with a product visual slot: `cover-product`, `bullets`, `heroimage`, `imagepoints`, `splitimage`. Skip it for decks with no product visuals.
+- **Ask first, once:** "Which UI reference: the live app plus hive-os code (recommended), or hive-os code only?" If the person gives their own screenshot, use it as is and skip this section.
+- **Live app:** open https://app.hive.com in the built-in browser and only look. Never change data or saved preferences (a layout switch saves to their account: take Gallery and similar views from code instead). Use fictional demo data only (the person's, or a believable made-up company), never real customer names or figures.
+- **Rebuild from code:** read the hive-os components for the screen (labels, lucide icons, order, tokens) before drawing. HDS v2 tokens: primary `#2b74d9`, border `#e7e8ef`, muted `#f0f1f5`, foreground `#272829`. Match the live app's labels, order and icons exactly. Never invent a feature, button or menu item.
+- **Output:** render the rebuilt screen to a PNG at least 2x the slot size and place it in the layout's image slot. Do not add shadows, frames or effects the layout doesn't already have, and keep the slot's size and position. If a screen can't be matched, leave a clearly marked `[Product screenshot]` placeholder and tell the person.
+- Tell the person which screens were rebuilt and which reference you used.
 
 ## What you may change
 - Words in eyebrow, title, headings, bullets, captions, numbers, source line.
